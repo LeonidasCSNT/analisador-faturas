@@ -1,0 +1,39 @@
+{
+  "name": "analisador-faturas",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Lê a fatura do cartão de crédito no próprio aparelho e explica em português simples.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "preparar": "node scripts/copiar-recursos.mjs",
+    "dev": "npm run preparar && vite",
+    "build": "npm run preparar && tsc --noEmit && vite build",
+    "start": "npm run build && vite preview --open",
+    "celular": "npm run build && vite preview --host",
+    "test": "vitest run",
+    "teste:tela": "npm run build && node testes/tela.mjs",
+    "ficticias": "node scripts/gerar-ficticias.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/lexend": "^5.3.1",
+    "@tesseract.js-data/por": "^1.0.0",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "pdf-lib": "^1.17.1",
+    "playwright-core": "^1.66.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

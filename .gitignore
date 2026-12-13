@@ -1,0 +1,26 @@
+node_modules/
+dist/
+capturas/
+*.log
+
+# Arquivos copiados de node_modules por scripts/copiar-recursos.mjs
+public/recursos/
+
+# Faturas reais nunca entram no Git. Só os exemplos fictícios são aceitos.
+*.pdf
+*.PDF
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+*.png
+*.PNG
+*.webp
+*.heic
+*.HEIC
+*.csv
+*.ofx
+faturas/
+minhas-faturas/
+!public/exemplos/ficticia-*.pdf
+!public/exemplos/ficticia-*.png
