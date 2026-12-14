@@ -23,4 +23,5 @@ public/recursos/
 faturas/
 minhas-faturas/
 !public/exemplos/ficticia-*.pdf
+!docs/exemplos/ficticia-*.pdf
 !public/exemplos/ficticia-*.png

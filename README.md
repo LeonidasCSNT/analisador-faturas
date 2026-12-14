@@ -11,6 +11,10 @@ Aceita **PDF** (inclusive com senha) e **foto** (JPG ou PNG). Foi pensado para N
 
 ## Como abrir
 
+Abra no navegador do computador ou do celular, sem instalar nada: **https://leonidascsnt.github.io/analisador-faturas/**
+
+### Rodar no seu computador
+
 É preciso ter o [Node.js](https://nodejs.org) 22.12 ou mais novo.
 
 No Windows, dê dois cliques em `Abrir aplicativo.cmd`. Em outros sistemas:
@@ -24,7 +28,7 @@ Para usar no celular, com ele e o computador no mesmo Wi-Fi, rode `npm run celul
 
 ## Privacidade
 
-- A fatura é lida dentro do navegador. Não há servidor, login nem envio de dados.
+- A fatura é lida dentro do navegador. Não há login nem envio de dados: o site só entrega o aplicativo.
 - O aplicativo pronto bloqueia qualquer conexão com outros endereços (regra `Content-Security-Policy` em `vite.config.ts`).
 - Nada fica guardado, a não ser que a pessoa marque "Lembrar desta fatura". Nesse caso, os dados ficam sem criptografia no navegador daquele aparelho.
 - O `.gitignore` recusa PDFs, fotos e planilhas, para uma fatura real não ir parar no Git.
@@ -52,9 +56,14 @@ npm run dev          # desenvolvimento
 npm test             # leitura, parcelas e categorias
 npm run teste:tela   # fluxo completo no Microsoft Edge, com capturas em capturas/
 npm run ficticias    # recria a fatura de exemplo
+npm run publicar     # atualiza a pasta docs, usada pelo GitHub Pages
 ```
 
 - `src/nucleo/`: leitura e contas, sem depender da tela
 - `src/leitura.ts`: abre PDF e foto no navegador (pdf.js e Tesseract)
 - `src/telas/`: interface
 - `scripts/ficticias.mjs`: faturas inventadas dos testes
+
+## Feito com
+
+[React](https://react.dev), [pdf.js](https://mozilla.github.io/pdf.js/) (Apache 2.0), [Tesseract.js](https://tesseract.projectnaptha.com) (Apache 2.0) e a fonte [Lexend](https://www.lexend.com) (OFL 1.1).

@@ -13,6 +13,7 @@
     "build": "npm run preparar && tsc --noEmit && vite build",
     "start": "npm run build && vite preview --open",
     "celular": "npm run build && vite preview --host",
+    "publicar": "npm run build && node scripts/publicar.mjs",
     "test": "vitest run",
     "teste:tela": "npm run build && node testes/tela.mjs",
     "ficticias": "node scripts/gerar-ficticias.mjs"
